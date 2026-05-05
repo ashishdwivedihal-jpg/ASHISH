@@ -1,2 +1,6 @@
 # ASHISH
 REVERSE OF 2-DIGIT NUMBER
+n=int(input("ENTER ANY 2-DIGIT NUMBER"))
+a=n%10
+b=n//10
+print("THE REVERSE OF THE NUMBER'n'",(a*10)+b)
